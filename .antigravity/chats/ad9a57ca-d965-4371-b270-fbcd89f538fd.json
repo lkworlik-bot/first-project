@@ -28,6 +28,30 @@
       "created_at": "2026-12-14T00:13:20.042Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "17eb9776-24e2-4b2d-b97d-a5241fae4120",
+      "role": "user",
+      "content": "могу ли я тебя сюда загрузить html-файл",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-14T00:14:07.282Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "41b8e910-776a-470a-adda-ca5e8f15ff55",
+      "role": "agent",
+      "content": "Да, конечно! Сделать это можно любым удобным способом:\n\n1. **Прикрепить файл** прямо к сообщению в чате (если интерфейс позволяет загрузку файлов).\n2. **Вставить HTML-код** прямо в текст сообщения — я сам сохраню его в нужный файл проекта.\n3. **Добавить файл в репозиторий** и написать мне его имя.\n\nПрисылайте файл или код и напишите, что нужно с ним сделать (например, разместить как главную страницу или доработать).",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "17eb9776-24e2-4b2d-b97d-a5241fae4120",
+      "created_at": "2026-12-14T00:14:15.409Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
